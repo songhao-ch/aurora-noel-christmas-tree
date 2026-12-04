@@ -1,1 +1,10 @@
-请帮我把 https://github.com/songhao-ch/aurora-noel-christmas-tree 部署到本地并打开浏览器预览。仓库是纯静态站点，不需要构建；启动本地服务器后访问 http://localhost:8000 即可。
+请帮我把 https://github.com/songhao-ch/aurora-noel-christmas-tree 部署到本地并打开浏览器预览。
+
+这是纯静态站点，不需要构建。
+
+请按下面的方式运行，避免使用会阻塞会话的前台服务器：
+
+- Windows：运行仓库里的 start-local.cmd。
+- macOS / Linux：运行 bash start-local.sh。
+
+如果脚本不可用，请用后台方式启动本地静态服务器，然后打开 http://localhost:8000/ ，并确保命令执行后立即返回，不要让服务器阻塞对话。
