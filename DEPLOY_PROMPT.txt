@@ -1,0 +1,1 @@
+请帮我把 https://github.com/songhao-ch/aurora-noel-christmas-tree 部署到本地并打开浏览器预览。仓库是纯静态站点，不需要构建；启动本地服务器后访问 http://localhost:8000 即可。
